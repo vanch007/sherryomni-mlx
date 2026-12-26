@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sherryomni-mlx"
+version = "0.1.0"
+description = "Pure Apple Silicon MLX port of SherryOmni 1.0 (Qwen4-35B-A3B + FastConformer + SherryTalker + Code2Wav)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mlx>=0.30.0",
+  "numpy>=1.26",
+  "safetensors>=0.4.3",
+  "tokenizers>=0.20",
+  "jinja2>=3.1",
+  "huggingface-hub>=0.34",
+  "soundfile>=0.12",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+parity = [
+  "torch>=2.5",
+  "pytest>=8",
+]
+
+[project.scripts]
+sherryomni-mlx = "sherryomni_mlx.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sherryomni_mlx*"]

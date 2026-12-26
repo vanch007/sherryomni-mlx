@@ -1,0 +1,868 @@
+{
+  "load_time_s": 62.318,
+  "load_active_gb": 24.056,
+  "scenarios": {
+    "s1_turn1_selfcorrect_tool": {
+      "reasoning": "The user wants to check order AB7492 and cancel it if not shipped. I need to look up the order first.",
+      "answer": "Let me look up that order for you right away.<tool_call>\n<function=lookup_order>\n<parameter=order_id>\nAB7492\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "lookup_order",
+            "arguments": {
+              "order_id": "AB7492"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 361,
+        "generated_tokens": 70,
+        "acoustic_encode_ms": 242.7,
+        "thinker_prefill_ms": 3409.0,
+        "thinker_ttft_ms": 3682.8,
+        "thinker_decode_s": 6.315,
+        "thinker_tok_per_s": 11.09,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 9.997,
+        "peak_memory_gb": 25.145,
+        "active_memory_gb": 24.144,
+        "mmap_ngram": true,
+        "speaker": "clara",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s1_turn2_ask_confirm_voice": {
+      "reasoning": "The user wants to cancel order AB7492. I should confirm before cancelling.",
+      "answer": "Got it — order AB7492, the Merino wool sweater in size M, $129.50. It's still processing, so it can be cancelled. Just to confirm: you'd like me to cancel this order?",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 208,
+        "generated_tokens": 70,
+        "acoustic_encode_ms": 221.8,
+        "thinker_prefill_ms": 1157.1,
+        "thinker_ttft_ms": 1387.1,
+        "thinker_decode_s": 6.093,
+        "thinker_tok_per_s": 11.49,
+        "talker_s": 11.815,
+        "codec_frames": 185,
+        "talker_frames_per_s": 15.66,
+        "code2wav_s": 0.494,
+        "audio_duration_s": 14.777,
+        "ttfa_offline_ms": 19789.5,
+        "speech_rtf": 0.833,
+        "e2e_rtf": 1.339,
+        "total_s": 19.793,
+        "peak_memory_gb": 26.27,
+        "active_memory_gb": 24.136,
+        "mmap_ngram": true,
+        "speaker": "clara",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 14.777,
+        "rms": 0.0946,
+        "peak": 0.6367,
+        "clip_pct": 0.0,
+        "silence_pct": 29.73,
+        "finite": true
+      }
+    },
+    "s1_turn3_confirmed_cancel_tool": {
+      "reasoning": "The user confirmed cancellation.",
+      "answer": "<tool_call>\n<function=cancel_order>\n<parameter=order_id>\nAB7492\n</parameter>\n<parameter=reason>\nCustomer ordered the wrong size\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "cancel_order",
+            "arguments": {
+              "order_id": "AB7492",
+              "reason": "Customer ordered the wrong size"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 530,
+        "generated_tokens": 53,
+        "acoustic_encode_ms": 338.7,
+        "thinker_prefill_ms": 1245.8,
+        "thinker_ttft_ms": 1593.3,
+        "thinker_decode_s": 4.387,
+        "thinker_tok_per_s": 12.08,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 5.98,
+        "peak_memory_gb": 25.221,
+        "active_memory_gb": 24.154,
+        "mmap_ngram": true,
+        "speaker": "clara",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s2_fr_travel": {
+      "reasoning": "The user asks in French: \"Bonjour. Quel est le meilleur moyen d'aller de l'aéroport Charles-de-Gaulle au centre de Paris en moins d'une heure ?\" Answer in one short plain-text sentence.\n\nBest: le RER B (environ 30-40 minutes) — or the Roissybus. RER B is fastest.",
+      "answer": "Le RER B est le plus rapide, il relie l'aéroport au centre de Paris en une trentaine de minutes.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 92,
+        "generated_tokens": 101,
+        "acoustic_encode_ms": 178.2,
+        "thinker_prefill_ms": 643.0,
+        "thinker_ttft_ms": 829.2,
+        "thinker_decode_s": 9.089,
+        "thinker_tok_per_s": 11.11,
+        "talker_s": 4.214,
+        "codec_frames": 63,
+        "talker_frames_per_s": 14.95,
+        "code2wav_s": 0.19,
+        "audio_duration_s": 5.017,
+        "ttfa_offline_ms": 14325.7,
+        "speech_rtf": 0.878,
+        "e2e_rtf": 2.856,
+        "total_s": 14.328,
+        "peak_memory_gb": 25.946,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "clara",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 5.017,
+        "rms": 0.1207,
+        "peak": 0.5156,
+        "clip_pct": 0.0,
+        "silence_pct": 19.93,
+        "finite": true
+      }
+    },
+    "s2_de_schedule": {
+      "reasoning": "The user wrote a garbled message. It seems like a request: \"Hallo, mein Flug geht morgen um 8 Uhr morgens. Wann sollte ich spätestens am Flughafen sein? Antworte kurz auf Deutsch.\"\n\nSo answer briefly in German.",
+      "answer": "Am besten zwei Stunden vor dem Abflug einchecken, also spätestens um 6 Uhr am Flughafen sein.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 92,
+        "generated_tokens": 71,
+        "acoustic_encode_ms": 224.7,
+        "thinker_prefill_ms": 717.9,
+        "thinker_ttft_ms": 953.6,
+        "thinker_decode_s": 6.42,
+        "thinker_tok_per_s": 11.06,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 7.369,
+        "peak_memory_gb": 24.397,
+        "active_memory_gb": 24.128,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s2_pt_bank": {
+      "reasoning": "The user lost their credit card last night and asks what to do immediately. Answer in Portuguese, one short sentence, plain text.",
+      "answer": "Ligue imediatamente para o banco para bloquear o cartão e solicitar a segunda via.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 91,
+        "generated_tokens": 44,
+        "acoustic_encode_ms": 198.0,
+        "thinker_prefill_ms": 597.4,
+        "thinker_ttft_ms": 802.5,
+        "thinker_decode_s": 3.893,
+        "thinker_tok_per_s": 11.3,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 4.695,
+        "peak_memory_gb": 24.398,
+        "active_memory_gb": 24.126,
+        "mmap_ngram": true,
+        "speaker": "bruno",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s2_it_dining": {
+      "reasoning": "The user asks in Italian: \"ciao, puoi consigliarmi un piatto tipico di Bologna in una sola frase breve.\" Answer in Italian, one short sentence, plain text.",
+      "answer": "Ti consiglio i tortellini in brodo, il piatto più rappresentativo della tradizione bolognese.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 70,
+        "generated_tokens": 56,
+        "acoustic_encode_ms": 154.3,
+        "thinker_prefill_ms": 496.7,
+        "thinker_ttft_ms": 657.0,
+        "thinker_decode_s": 4.76,
+        "thinker_tok_per_s": 11.77,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 5.416,
+        "peak_memory_gb": 24.336,
+        "active_memory_gb": 24.126,
+        "mmap_ngram": true,
+        "speaker": "mateo",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s2_zh_mandarin_probe": {
+      "reasoning": "",
+      "answer": "从上海到北京坐高铁大约需要4到6小时，具体取决于车次和停靠站。",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 88,
+        "generated_tokens": 20,
+        "acoustic_encode_ms": 197.2,
+        "thinker_prefill_ms": 566.7,
+        "thinker_ttft_ms": 771.3,
+        "thinker_decode_s": 1.785,
+        "thinker_tok_per_s": 11.2,
+        "talker_s": 5.362,
+        "codec_frames": 79,
+        "talker_frames_per_s": 14.73,
+        "code2wav_s": 0.269,
+        "audio_duration_s": 6.297,
+        "ttfa_offline_ms": 8186.4,
+        "speech_rtf": 0.894,
+        "e2e_rtf": 1.3,
+        "total_s": 8.188,
+        "peak_memory_gb": 26.143,
+        "active_memory_gb": 24.125,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 6.297,
+        "rms": 0.1567,
+        "peak": 0.9258,
+        "clip_pct": 0.0,
+        "silence_pct": 21.91,
+        "finite": true
+      }
+    },
+    "s2_es_voice_to_en_voice": {
+      "reasoning": "The user asks in Spanish: \"What is the main difference between an API and GraphQL?\" Answer briefly in English, one short sentence.\n\nWait, \"Always reply in clear English, plain text, one short sentence.\" So answer in English, one short sentence.",
+      "answer": "An API is a general interface for connecting systems, while GraphQL is a specific query language for APIs that lets clients request exactly the data they need.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 70,
+        "generated_tokens": 83,
+        "acoustic_encode_ms": 158.5,
+        "thinker_prefill_ms": 593.5,
+        "thinker_ttft_ms": 757.4,
+        "thinker_decode_s": 7.298,
+        "thinker_tok_per_s": 11.37,
+        "talker_s": 9.24,
+        "codec_frames": 139,
+        "talker_frames_per_s": 15.04,
+        "code2wav_s": 0.393,
+        "audio_duration_s": 11.097,
+        "ttfa_offline_ms": 17687.1,
+        "speech_rtf": 0.868,
+        "e2e_rtf": 1.594,
+        "total_s": 17.69,
+        "peak_memory_gb": 26.523,
+        "active_memory_gb": 24.128,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 11.097,
+        "rms": 0.124,
+        "peak": 0.9727,
+        "clip_pct": 0.0,
+        "silence_pct": 22.72,
+        "finite": true
+      }
+    },
+    "s2_codeswitch_spanglish": {
+      "reasoning": "The user wants a short polite message to a colleague in Madrid saying \"La reunión se mueve a las cuatro de la tarde\" — the meeting moves to 4 pm. They wrote in Spanish with some typos. I should respond in the mixed English/Spanish style naturally.\n\nLet me write a short polite message.\n\n\"La reunión se mueve a las cuatro de la tarde\" — the meeting is moved to 4 pm.\n\nI'll draft it.",
+      "answer": "Claro, aquí tienes un mensaje breve y cortés:\n\n---\n\nHola, [nombre]:\n\nTe escribo para avisarte de que la reunión de mañana se mueve a las cuatro de la tarde. Disculpa el cambio de última hora.\n\n¿Te sigue bien así?\n\nUn saludo,\n[Tu nombre]\n\n---\n\nSi prefieres un tono más informal o uno más formal, dime y lo ajusto.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 90,
+        "generated_tokens": 186,
+        "acoustic_encode_ms": 180.7,
+        "thinker_prefill_ms": 713.8,
+        "thinker_ttft_ms": 900.2,
+        "thinker_decode_s": 16.654,
+        "thinker_tok_per_s": 11.17,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 17.554,
+        "peak_memory_gb": 24.391,
+        "active_memory_gb": 24.134,
+        "mmap_ngram": true,
+        "speaker": "alba",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s2_es_mx_math": {
+      "reasoning": "The user asks: \"cuánto es 150 dólares menos el 20 por ciento\" — 150 - 20% = 120.",
+      "answer": "120",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 74,
+        "generated_tokens": 42,
+        "acoustic_encode_ms": 171.5,
+        "thinker_prefill_ms": 503.4,
+        "thinker_ttft_ms": 681.0,
+        "thinker_decode_s": 3.689,
+        "thinker_tok_per_s": 11.38,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 4.37,
+        "peak_memory_gb": 24.336,
+        "active_memory_gb": 24.125,
+        "mmap_ngram": true,
+        "speaker": "mateo",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s3_math_none": {
+      "reasoning": "",
+      "answer": "The original price was $100. Two jackets at full price would cost $200.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 104,
+        "generated_tokens": 21,
+        "acoustic_encode_ms": 208.2,
+        "thinker_prefill_ms": 561.5,
+        "thinker_ttft_ms": 776.3,
+        "thinker_decode_s": 1.846,
+        "thinker_tok_per_s": 11.38,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 2.622,
+        "peak_memory_gb": 24.421,
+        "active_memory_gb": 24.125,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "none"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s3_math_low": {
+      "reasoning": "The jacket sells for $80 after 20% discount. Original price = 80/0.8 = $100. Two jackets at full price = $200.",
+      "answer": "Original price: $100 (since $80 is 80% of the original, 80 ÷ 0.8 = 100).\n\nTwo jackets at full price: $200.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 103,
+        "generated_tokens": 90,
+        "acoustic_encode_ms": 234.3,
+        "thinker_prefill_ms": 478.5,
+        "thinker_ttft_ms": 717.8,
+        "thinker_decode_s": 7.824,
+        "thinker_tok_per_s": 11.5,
+        "talker_s": 5.432,
+        "codec_frames": 162,
+        "talker_frames_per_s": 29.82,
+        "code2wav_s": 4.502,
+        "audio_duration_s": 12.937,
+        "ttfa_offline_ms": 18477.5,
+        "speech_rtf": 0.768,
+        "e2e_rtf": 1.428,
+        "total_s": 18.48,
+        "peak_memory_gb": 26.421,
+        "active_memory_gb": 24.131,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 12.937,
+        "rms": 0.0918,
+        "peak": 0.9141,
+        "clip_pct": 0.0,
+        "silence_pct": 33.21,
+        "finite": true
+      }
+    },
+    "s3_math_high": {
+      "reasoning": "The jacket sells for $80 after a 20% discount. So original price = 80 / 0.8 = $100. Two jackets at full price = $200.",
+      "answer": "**Original price: $100** — since $80 is 80% of the original, $80 ÷ 0.80 = $100.\n\n**Two jackets at full price: $200** (2 × $100).",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 103,
+        "generated_tokens": 105,
+        "acoustic_encode_ms": 408.9,
+        "thinker_prefill_ms": 3457.9,
+        "thinker_ttft_ms": 3873.6,
+        "thinker_decode_s": 21.552,
+        "thinker_tok_per_s": 4.87,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 25.432,
+        "peak_memory_gb": 24.419,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "high"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s4_long_memo_summary": {
+      "reasoning": "Let me extract: MOQ 500 units, unit price $14.50, ship date next Wednesday, December 30. Action items: Maya — send packaging artwork by Friday noon; David — compare air freight vs sea freight quotes under $2,000.\n\nNote \"moq_units\" — the factory confirmed the MOQ is 500 units.",
+      "answer": "```json\n{\n  \"moq_units\": 500,\n  \"unit_price_usd\": 14.5,\n  \"ship_date\": \"next Wednesday, December 30\",\n  \"action_items\": [\n    {\n      \"assignee\": \"Maya\",\n      \"task\": \"Send the packaging artwork\",\n      \"due\": \"Friday noon\"\n    },\n    {\n      \"assignee\": \"David\",\n      \"task\": \"Compare air freight vs sea freight quotes under $2,000\",\n      \"due\": null\n    }\n  ]\n}\n```",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 222,
+        "generated_tokens": 217,
+        "acoustic_encode_ms": 1100.4,
+        "thinker_prefill_ms": 2334.6,
+        "thinker_ttft_ms": 3474.2,
+        "thinker_decode_s": 26.525,
+        "thinker_tok_per_s": 8.18,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 30.015,
+        "peak_memory_gb": 24.764,
+        "active_memory_gb": 24.145,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      },
+      "input_duration_s": 24.4
+    },
+    "s5_snr10db": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMadrid\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Madrid"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 183,
+        "generated_tokens": 26,
+        "acoustic_encode_ms": 1106.5,
+        "thinker_prefill_ms": 1210.7,
+        "thinker_ttft_ms": 2350.5,
+        "thinker_decode_s": 6.023,
+        "thinker_tok_per_s": 4.32,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 8.402,
+        "peak_memory_gb": 24.651,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s5_snr5db": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMadrid\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Madrid"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 183,
+        "generated_tokens": 26,
+        "acoustic_encode_ms": 367.9,
+        "thinker_prefill_ms": 535.9,
+        "thinker_ttft_ms": 923.8,
+        "thinker_decode_s": 1.027,
+        "thinker_tok_per_s": 25.32,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 1.95,
+        "peak_memory_gb": 24.651,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s5_snr0db": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMadrid\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Madrid"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 183,
+        "generated_tokens": 26,
+        "acoustic_encode_ms": 83.8,
+        "thinker_prefill_ms": 321.1,
+        "thinker_ttft_ms": 408.3,
+        "thinker_decode_s": 0.988,
+        "thinker_tok_per_s": 26.32,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 1.396,
+        "peak_memory_gb": 24.651,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s5_fast_135x": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nSeville\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Seville"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 182,
+        "generated_tokens": 27,
+        "acoustic_encode_ms": 127.4,
+        "thinker_prefill_ms": 433.1,
+        "thinker_ttft_ms": 565.1,
+        "thinker_decode_s": 1.22,
+        "thinker_tok_per_s": 22.13,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 1.783,
+        "peak_memory_gb": 24.648,
+        "active_memory_gb": 24.13,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s5_phone_bandpass": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nLondon\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "London"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 197,
+        "generated_tokens": 26,
+        "acoustic_encode_ms": 84.3,
+        "thinker_prefill_ms": 352.5,
+        "thinker_ttft_ms": 443.1,
+        "thinker_decode_s": 1.432,
+        "thinker_tok_per_s": 18.15,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 1.884,
+        "peak_memory_gb": 24.694,
+        "active_memory_gb": 24.131,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s5_quiet_m18db": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nTokyo\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Tokyo"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 189,
+        "generated_tokens": 27,
+        "acoustic_encode_ms": 682.7,
+        "thinker_prefill_ms": 322.2,
+        "thinker_ttft_ms": 1015.8,
+        "thinker_decode_s": 5.788,
+        "thinker_tok_per_s": 4.66,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 6.804,
+        "peak_memory_gb": 24.668,
+        "active_memory_gb": 24.131,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s6_piper_diagnosis": {
+      "temp_0.6": {
+        "frames": 100,
+        "elapsed_s": 7.72,
+        "duration_s": 7.977,
+        "rms": 0.0557,
+        "peak": 0.4473,
+        "clip_pct": 0.0,
+        "silence_pct": 7.89,
+        "finite": true
+      },
+      "temp_0.9": {
+        "frames": 106,
+        "elapsed_s": 10.11,
+        "duration_s": 8.457,
+        "rms": 0.085,
+        "peak": 0.5508,
+        "clip_pct": 0.0,
+        "silence_pct": 7.99,
+        "finite": true
+      }
+    },
+    "s7_short_name_none": {
+      "reasoning": "",
+      "answer": "I am Qwen, a large multimodal model developed by Tongyi Lab.",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 30,
+        "generated_tokens": 16,
+        "acoustic_encode_ms": 360.0,
+        "thinker_prefill_ms": 5498.8,
+        "thinker_ttft_ms": 5864.4,
+        "thinker_decode_s": 4.663,
+        "thinker_tok_per_s": 3.43,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 10.528,
+        "peak_memory_gb": 24.231,
+        "active_memory_gb": 24.121,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "none"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s7_short_name_low": {
+      "reasoning": "The user asks \"What is your name?\" — simple. I'm Qwen, developed by Alibaba Group.",
+      "answer": "I'm Qwen, a large language model developed by Alibaba Group. How can I help you today?",
+      "tool_calls": [],
+      "metrics": {
+        "prompt_tokens": 29,
+        "generated_tokens": 44,
+        "acoustic_encode_ms": 500.2,
+        "thinker_prefill_ms": 674.9,
+        "thinker_ttft_ms": 1180.8,
+        "thinker_decode_s": 6.717,
+        "thinker_tok_per_s": 6.55,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 7.899,
+        "peak_memory_gb": 24.229,
+        "active_memory_gb": 24.123,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 0.0
+      }
+    },
+    "s7_boundary": {
+      "exact_30s": {
+        "ok": true,
+        "answer": "Maya and David.",
+        "prompt_tokens": 224,
+        "acoustic_encode_ms": 280.5
+      },
+      "over_30s": {
+        "rejected_as_expected": true,
+        "error": "Expected finite mono audio of 20 ms to 30 s (320..480000 samples) at 16 kHz, got shape (488000,)"
+      }
+    }
+  }
+}

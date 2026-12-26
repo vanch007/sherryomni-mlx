@@ -1,0 +1,147 @@
+{
+  "es_alba_low_clean": {
+    "reasoning": "The user wants a recommendation for a plate typical of Jerez de la Frontera in a single brief sentence, in Spanish, plain text.\n\nTypical: \"pescaíto frito\" or \"rabo de toro\" or \"flamenquín\" or \"torreznos\" or \"espaguetis a la jerezana\". Let me answer briefly.",
+    "answer": "Te recomiendo probar el pescaíto frito, un clásico de las tabancas jerezanas que no te puedes perder.",
+    "thinker_metrics": {
+      "prompt_tokens": 73,
+      "generated_tokens": 107,
+      "acoustic_encode_ms": 139.6,
+      "thinker_prefill_ms": 340.0,
+      "thinker_ttft_ms": 504.7,
+      "thinker_decode_s": 6.896,
+      "thinker_tok_per_s": 15.52,
+      "talker_s": 0.0,
+      "codec_frames": 0,
+      "talker_frames_per_s": null,
+      "code2wav_s": 0.0,
+      "audio_duration_s": 0.0,
+      "ttfa_offline_ms": null,
+      "speech_rtf": null,
+      "e2e_rtf": null,
+      "total_s": 7.399,
+      "peak_memory_gb": 24.335,
+      "active_memory_gb": 24.129,
+      "mmap_ngram": true,
+      "speaker": "alba",
+      "reasoning_effort": "low"
+    },
+    "streaming_5frame": {
+      "frames": 83,
+      "first_5frame_pcm_ms": 402.5,
+      "talker_plus_c2w_s": 5.664,
+      "c2w_decode_s": 0.211,
+      "frames_per_s": 15.22,
+      "speech_rtf": 0.853
+    },
+    "audio": {
+      "duration_s": 6.617,
+      "rms": 0.1287,
+      "peak": 0.7773,
+      "clip_pct": 0.0,
+      "silence_pct": 32.14,
+      "finite": true
+    }
+  },
+  "en_dave_none_stream": {
+    "answer": "Seville is the capital of Andalusia, and it's home to the world's largest Gothic cathedral.",
+    "thinker_metrics": {
+      "prompt_tokens": 79,
+      "generated_tokens": 22,
+      "acoustic_encode_ms": 100.5,
+      "thinker_prefill_ms": 294.8,
+      "thinker_ttft_ms": 401.2,
+      "thinker_decode_s": 1.392,
+      "thinker_tok_per_s": 15.8,
+      "talker_s": 0.0,
+      "codec_frames": 0,
+      "talker_frames_per_s": null,
+      "code2wav_s": 0.0,
+      "audio_duration_s": 0.0,
+      "ttfa_offline_ms": null,
+      "speech_rtf": null,
+      "e2e_rtf": null,
+      "total_s": 1.792,
+      "peak_memory_gb": 24.351,
+      "active_memory_gb": 24.124,
+      "mmap_ngram": true,
+      "speaker": "dave",
+      "reasoning_effort": "none"
+    },
+    "streaming_5frame": {
+      "frames": 71,
+      "first_5frame_pcm_ms": 313.6,
+      "talker_plus_c2w_s": 3.856,
+      "c2w_decode_s": 0.182,
+      "frames_per_s": 19.32,
+      "speech_rtf": 0.679
+    },
+    "ttfa_after_text_5frame_ms": 2105.6,
+    "ttfa_async_est_5frame_ms": 714.8,
+    "audio": {
+      "duration_s": 5.657,
+      "rms": 0.1783,
+      "peak": 0.9844,
+      "clip_pct": 0.0,
+      "silence_pct": 19.57,
+      "finite": true
+    }
+  },
+  "extra_voices": {
+    "bruno": {
+      "frames": 24,
+      "first_5frame_pcm_ms": 316.6,
+      "talker_plus_c2w_s": 1.354,
+      "c2w_decode_s": 0.06,
+      "frames_per_s": 18.55,
+      "speech_rtf": 0.705,
+      "duration_s": 1.897,
+      "rms": 0.0582,
+      "peak": 0.3359,
+      "clip_pct": 0.0,
+      "silence_pct": 48.36,
+      "finite": true
+    },
+    "clara": {
+      "frames": 19,
+      "first_5frame_pcm_ms": 302.8,
+      "talker_plus_c2w_s": 1.055,
+      "c2w_decode_s": 0.049,
+      "frames_per_s": 18.88,
+      "speech_rtf": 0.694,
+      "duration_s": 1.497,
+      "rms": 0.0892,
+      "peak": 0.4785,
+      "clip_pct": 0.0,
+      "silence_pct": 45.58,
+      "finite": true
+    },
+    "mateo": {
+      "frames": 21,
+      "first_5frame_pcm_ms": 270.0,
+      "talker_plus_c2w_s": 1.141,
+      "c2w_decode_s": 0.059,
+      "frames_per_s": 19.42,
+      "speech_rtf": 0.679,
+      "duration_s": 1.657,
+      "rms": 0.0989,
+      "peak": 0.7227,
+      "clip_pct": 0.0,
+      "silence_pct": 33.6,
+      "finite": true
+    },
+    "piper": {
+      "frames": 60,
+      "first_5frame_pcm_ms": 286.1,
+      "talker_plus_c2w_s": 3.237,
+      "c2w_decode_s": 0.158,
+      "frames_per_s": 19.49,
+      "speech_rtf": 0.674,
+      "duration_s": 4.777,
+      "rms": 0.0282,
+      "peak": 0.291,
+      "clip_pct": 0.0,
+      "silence_pct": 89.61,
+      "finite": true
+    }
+  }
+}

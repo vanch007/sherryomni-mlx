@@ -1,0 +1,44 @@
+{
+  "mode": "mmap",
+  "mmap_ngram": true,
+  "load_time_s": 58.303,
+  "load_active_gb": 24.056,
+  "load_peak_gb": 24.056,
+  "cases": {
+    "en_s2s_dave_low": {
+      "reasoning": "The capital of Andalusia is Seville. Quick fact: Seville's Alcázar is the oldest still-used royal palace in the world.",
+      "answer": "Seville is the capital of Andalusia, and its Alcázar palace is the oldest royal residence still in use in the world.",
+      "metrics": {
+        "prompt_tokens": 72,
+        "generated_tokens": 59,
+        "acoustic_encode_ms": 157.5,
+        "thinker_prefill_ms": 313.2,
+        "thinker_ttft_ms": 496.5,
+        "thinker_decode_s": 3.774,
+        "thinker_tok_per_s": 15.63,
+        "talker_s": 6.008,
+        "codec_frames": 102,
+        "talker_frames_per_s": 16.98,
+        "code2wav_s": 0.235,
+        "audio_duration_s": 8.137,
+        "ttfa_offline_ms": 10514.5,
+        "speech_rtf": 0.767,
+        "e2e_rtf": 1.292,
+        "total_s": 10.517,
+        "peak_memory_gb": 26.054,
+        "active_memory_gb": 24.126,
+        "mmap_ngram": true,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 8.137,
+        "rms": 0.1585,
+        "peak": 1.0,
+        "clip_pct": 0.0005,
+        "silence_pct": 22.06,
+        "finite": true
+      }
+    }
+  }
+}

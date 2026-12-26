@@ -1,0 +1,191 @@
+{
+  "mode": "ram",
+  "mmap_ngram": false,
+  "load_time_s": 62.755,
+  "load_active_gb": 34.785,
+  "load_peak_gb": 34.785,
+  "cases": {
+    "en_s2s_dave_low": {
+      "reasoning": "The capital of Andalusia is Seville. Quick fact: Seville's Alcázar is the oldest still-used royal palace in the world.",
+      "answer": "Seville is the capital of Andalusia, and its Alcázar palace is the oldest royal residence still in use in the world.",
+      "metrics": {
+        "prompt_tokens": 72,
+        "generated_tokens": 59,
+        "acoustic_encode_ms": 157.8,
+        "thinker_prefill_ms": 836.6,
+        "thinker_ttft_ms": 1028.4,
+        "thinker_decode_s": 3.764,
+        "thinker_tok_per_s": 15.68,
+        "talker_s": 6.964,
+        "codec_frames": 122,
+        "talker_frames_per_s": 17.52,
+        "code2wav_s": 0.272,
+        "audio_duration_s": 9.737,
+        "ttfa_offline_ms": 12031.1,
+        "speech_rtf": 0.743,
+        "e2e_rtf": 1.236,
+        "total_s": 12.033,
+        "peak_memory_gb": 36.967,
+        "active_memory_gb": 34.856,
+        "mmap_ngram": false,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 9.737,
+        "rms": 0.0919,
+        "peak": 0.9727,
+        "clip_pct": 0.0,
+        "silence_pct": 39.74,
+        "finite": true
+      }
+    },
+    "es_s2s_alba_none": {
+      "reasoning": "",
+      "answer": "Prueba con un **tapas de jamón ibérico de bellota** en El Corte Inglés, o mejor aún, en una taberna de toda la vida como **La Tasca** o **Bodegas Herederos**.",
+      "metrics": {
+        "prompt_tokens": 65,
+        "generated_tokens": 48,
+        "acoustic_encode_ms": 127.4,
+        "thinker_prefill_ms": 557.7,
+        "thinker_ttft_ms": 689.7,
+        "thinker_decode_s": 2.915,
+        "thinker_tok_per_s": 16.47,
+        "talker_s": 13.05,
+        "codec_frames": 252,
+        "talker_frames_per_s": 19.31,
+        "code2wav_s": 0.554,
+        "audio_duration_s": 20.137,
+        "ttfa_offline_ms": 17208.8,
+        "speech_rtf": 0.676,
+        "e2e_rtf": 0.855,
+        "total_s": 17.213,
+        "peak_memory_gb": 37.331,
+        "active_memory_gb": 34.856,
+        "mmap_ngram": false,
+        "speaker": "alba",
+        "reasoning_effort": "none"
+      },
+      "audio": {
+        "duration_s": 20.137,
+        "rms": 0.0987,
+        "peak": 0.8008,
+        "clip_pct": 0.0,
+        "silence_pct": 4.21,
+        "finite": true
+      }
+    },
+    "es_tool_call_turn1": {
+      "reasoning": "",
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nMadrid\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Madrid"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 192,
+        "generated_tokens": 26,
+        "acoustic_encode_ms": 123.2,
+        "thinker_prefill_ms": 760.6,
+        "thinker_ttft_ms": 887.2,
+        "thinker_decode_s": 2.419,
+        "thinker_tok_per_s": 10.75,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 3.305,
+        "peak_memory_gb": 35.405,
+        "active_memory_gb": 34.86,
+        "mmap_ngram": false,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "silent": true
+    },
+    "es_tool_reply_turn1": {
+      "answer": "Hoy en Madrid hay 14 grados y está soleado.",
+      "metrics": {
+        "prompt_tokens": 107,
+        "generated_tokens": 22,
+        "acoustic_encode_ms": 58.4,
+        "thinker_prefill_ms": 269.1,
+        "thinker_ttft_ms": 330.5,
+        "thinker_decode_s": 1.344,
+        "thinker_tok_per_s": 16.37,
+        "talker_s": 2.421,
+        "codec_frames": 46,
+        "talker_frames_per_s": 19.0,
+        "code2wav_s": 0.11,
+        "audio_duration_s": 3.657,
+        "ttfa_offline_ms": 4204.6,
+        "speech_rtf": 0.692,
+        "e2e_rtf": 1.15,
+        "total_s": 4.206,
+        "peak_memory_gb": 36.566,
+        "active_memory_gb": 34.855,
+        "mmap_ngram": false,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      },
+      "audio": {
+        "duration_s": 3.657,
+        "rms": 0.1418,
+        "peak": 1.0,
+        "clip_pct": 0.0182,
+        "silence_pct": 18.73,
+        "finite": true
+      }
+    },
+    "es_multiturn_followup": {
+      "answer": "<tool_call>\n<function=get_weather>\n<parameter=city>\nBilbao\n</parameter>\n</function>\n</tool_call>",
+      "tool_calls": [
+        {
+          "id": "call_1",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": {
+              "city": "Bilbao"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "prompt_tokens": 282,
+        "generated_tokens": 28,
+        "acoustic_encode_ms": 235.5,
+        "thinker_prefill_ms": 991.2,
+        "thinker_ttft_ms": 1244.9,
+        "thinker_decode_s": 1.686,
+        "thinker_tok_per_s": 16.61,
+        "talker_s": 0.0,
+        "codec_frames": 0,
+        "talker_frames_per_s": null,
+        "code2wav_s": 0.0,
+        "audio_duration_s": 0.0,
+        "ttfa_offline_ms": null,
+        "speech_rtf": null,
+        "e2e_rtf": null,
+        "total_s": 2.93,
+        "peak_memory_gb": 35.652,
+        "active_memory_gb": 34.866,
+        "mmap_ngram": false,
+        "speaker": "dave",
+        "reasoning_effort": "low"
+      }
+    }
+  }
+}
